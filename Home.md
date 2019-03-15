@@ -1,3 +1,5 @@
+# Architecture Conformance Checking
+
 # CNL Toolchain - Motivation
 
 The CNL toolchain supports software architects and developers in specifying and in verifying architectural rules of their software system. 
@@ -6,8 +8,6 @@ The main idea of the approach is to flexibly capture the architecture language w
 
 The approach is based on so-called ontologies and, in particular, description logics as an ontology language. Architectural concepts and relations are described as ontology concepts and relations, respectively. This allows architectural rules to be formalized as class axioms. Using reasoning services, the architectural rules can be automatically verified against the source code. 
 Since ontologies are not bound to domain-specific concepts and relations, they can be freely defined by software architects and developers. This makes up the flexibility of the approach. Software architects are not restricted to concepts and relations of a concept language provided by a conformance checking tool, e.g., _module_, _component_, or _layer_. Additionally, they can customize the meaning of the concepts and relations they define for the language.
-
-
 
 Architectural rules are specified using a so-called Controlled Natural Language (CNL). The CNL acts as a frontend for the underlying formalism, i.e., description logics. It aims for a more understandable and usable specification of architectural rules that can be - at the same time - integrated into architecture documentations. The approach provides a parser for arc42 and Architecture Decision Record templates. In this way, architectural rules can be simply documented in asciidoc documentation and automatically extracted for further analysis. 
 
