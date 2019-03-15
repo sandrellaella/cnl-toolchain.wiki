@@ -8,21 +8,36 @@ https://www.stardog.com/
 > stardog-admin server start
 
 # Running the Example Project
-- CNL toolchain project contains one class with a main method
-- main method can be started from an IDE
-- or the compiled class can be invoked from the command line interface
-- in the future it is planned to provide support for continous validation, e.g., by integrating the approach into the build process (e.g. maven) or into a continuous integration server (e.g. Jenkins)
-- example project is based on architectural rules as defined in the TEAMMATES project, see https://github.com/TEAMMATES/teammates
-- two rules are defined
-- a very simple source code is provided
-- two java classes; PersonLogic and PersonDB; each representing an implementation of an architecture concept; PersonLogic is a Logic Type; PersonDB is a DBType
-- the source code violates the two rules
-- PersonLogic does not use any DBType; PersonDB uses PersonLogic
+The CNL toolchain project contains one class CNLToolchain.java with a main method that combines all the components of the toolchain. There are two possibilities to start the toolchain:
+
+1. IDE
+2. Command Line Interface
+
+For the future, it is planned to provide support for continous validation, e.g., by integrating the approach into the build process (e.g. maven) or into a continuous integration server (e.g. Jenkins). 
+
+In order to demonstrate the approach, an example project (simple-example-project) is provided. 
+The project defines two architectural rules. The rules are based on a project called TEAMMATES, see https://github.com/TEAMMATES/teammates. In this project, the two architecture concepts - amongst others - are defined: LogicType and DBType. A LogicType is responsible for business logic, whereas a DBType handles the communication with the Database. For the two concepts, the following rules apply:
+
+> Every LogicType must use a DBType.
+
+and
+
+> No DBType can use a LogicType.
+
+These two rules are documented in the architecture.adoc file stored in the example project. This is an asciidoc-based arc42 template. 
+The project contains only two Java files: PersonLogic and PersonDB. PersonLogic implements the LogicType concept and PersonDB implements the DBType concept. Both Java classes contain a violation. In the following, the CNL toolchain is applied on the project in order to detect the violations.
+
+## Initializing
+
 - specify path to architecture document
 - specify path to source code
 - specify server address; at the moment, a local instance of the stardog server is assumed
 - specify the database in which the results should be stored
 - if database does not exist yet, a new one is created
 - context: defines the named graph where the results are stored in the Stardog knowledge base
+
+## Executing 
 - executing...
+
+## Showing the results of the verification
 - get the results from the database by SPARQL queries
