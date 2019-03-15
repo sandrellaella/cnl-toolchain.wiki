@@ -13,4 +13,7 @@ Since ontologies are not bound to domain-specific concepts and relations, they c
 
 Architectural rules are specified using a so-called Controlled Natural Language (CNL). The CNL acts as a frontend for the underlying formalism, i.e., description logics. It aims for a more understandable and usable specification of architectural rules that can be - at the same time - integrated into architecture documentations. The approach provides a parser for arc42 and Architecture Decision Record templates. In this way, architectural rules can be simply documented in asciidoc documentation and automatically extracted for further analysis. 
 
+# Architectural Rule Specification
+
+**TODO rule types and sentence structures**
 
