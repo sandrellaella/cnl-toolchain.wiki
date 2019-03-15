@@ -1,4 +1,4 @@
-# CNL Toolchain - Overview
+# CNL Toolchain - Motivation
 
 The CNL toolchain supports software architects and developers in specifying and in verifying architectural rules of their software system. 
 
@@ -11,4 +11,6 @@ Since ontologies are not bound to domain-specific concepts and relations, they c
 
 Architectural rules are specified using a so-called Controlled Natural Language (CNL). The CNL acts as a frontend for the underlying formalism, i.e., description logics. It aims for a more understandable and usable specification of architectural rules that can be - at the same time - integrated into architecture documentations. The approach provides a parser for arc42 and Architecture Decision Record templates. In this way, architectural rules can be simply documented in asciidoc documentation and automatically extracted for further analysis. 
 
+# Implementation
 
+The implementation of the CNL tool chain makes use of Semantic Web technologies such as OWL and SWRL. The architecture ontology and the source code are stored in OWL. Mapping rules for extracting the implemented architecture are formalized as SWRL rules. The Stardog Knowledge Graph provides the necessary infrastructure for storing the ontologies and for performing reasoning in order to validate architectural rules.
