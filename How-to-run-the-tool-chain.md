@@ -5,6 +5,8 @@ https://www.stardog.com/
 - request a 60-day trial enterprise version (unlimited size of knowledge base; community version only allows a limited size of triples)
 - start stardog server
 
+> stardog-admin server start
+
 # Running the Example Project
 - CNL toolchain project contains one class with a main method
 - main method can be started from an IDE
@@ -18,6 +20,7 @@ https://www.stardog.com/
 - PersonLogic does not use any DBType; PersonDB uses PersonLogic
 - specify path to architecture document
 - specify path to source code
+- specify server address; at the moment, a local instance of the stardog server is assumed
 - specify the database in which the results should be stored
 - if database does not exist yet, a new one is created
 - context: defines the named graph where the results are stored in the Stardog knowledge base
