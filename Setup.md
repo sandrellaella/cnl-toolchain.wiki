@@ -17,3 +17,5 @@ https://www.stardog.com/
 - specify the database in which the results should be stored
 - if database does not exist yet, a new one is created
 - context: defines the named graph where the results are stored in the Stardog knowledge base
+- executing...
+- get the results from the database by SPARQL queries
