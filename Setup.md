@@ -3,6 +3,9 @@
 ## Installing Stardog Knowledge Graph
 
 https://www.stardog.com/
+- you need a licence
+- request a 60-day trial enterprise version (unlimited size of knowledge base; community version only allows a limited size of triples)
+- start stardog server
 
 ## Running the Example Project
 - CNL toolchain project contains one class with a main method
