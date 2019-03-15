@@ -4,3 +4,5 @@
 ## Installing Stardog Knowledge Graph
 
 https://www.stardog.com/
+
+## Running the Example Project
