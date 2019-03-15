@@ -1,6 +1,6 @@
 # CNL Toolchain - Overview
 
-The CNL toolchain supports software architects and developers to specify and to verify architectural rules of their software system. 
+The CNL toolchain supports software architects and developers in specifying and in verifying architectural rules of their software system. 
 
 The main idea of the approach is to capture the architecture language with which the software architecture is described. 
 
