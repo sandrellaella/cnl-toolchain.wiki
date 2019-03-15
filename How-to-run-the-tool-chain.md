@@ -8,11 +8,7 @@ https://www.stardog.com/
 > stardog-admin server start
 
 # Running the Example Project
-The CNL toolchain project contains one class CNLToolchain.java with a main method that combines all the components of the toolchain. There are two possibilities to start the toolchain:
-
-1. IDE
-2. Command Line Interface
-
+The CNL toolchain project contains one class CNLToolchain.java with a main method that combines all the components of the toolchain. Currently, the prototype can only be started from the Eclipse IDE. Support for starting the toolchain from the command line interface is work in progress. 
 For the future, it is planned to provide support for continous validation, e.g., by integrating the approach into the build process (e.g. maven) or into a continuous integration server (e.g. Jenkins). 
 
 In order to demonstrate the approach, an example project (simple-example-project) is provided. 
@@ -29,6 +25,7 @@ The project contains only two Java files: PersonLogic and PersonDB. PersonLogic 
 
 ## Initializing
 
+- clone the example project
 - specify path to architecture document
 - specify path to source code
 - specify server address; at the moment, a local instance of the stardog server is assumed
