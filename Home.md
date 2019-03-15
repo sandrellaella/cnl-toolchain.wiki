@@ -1,5 +1,7 @@
 # Architecture Conformance Checking
 
+**provides an overview on how conformance checking works**
+
 # CNL Toolchain - Motivation
 
 The CNL toolchain supports software architects and developers in specifying and in verifying architectural rules of their software system. 
