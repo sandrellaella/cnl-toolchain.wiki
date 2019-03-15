@@ -5,7 +5,9 @@
 https://www.stardog.com/
 
 ## Running the Example Project
-
+- CNL toolchain project contains one class with a main method
+- main method can be started from an IDE
+- or the compiled class can be invoked from the command line interface
 - example project is based on architectural rules as defined in the TEAMMATES project, see https://github.com/TEAMMATES/teammates
 - two rules are defined
 - a very simple source code is provided
