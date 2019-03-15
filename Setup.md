@@ -1,8 +1,19 @@
 # How to run the tool chain
 
-
 ## Installing Stardog Knowledge Graph
 
 https://www.stardog.com/
 
 ## Running the Example Project
+
+- example project is based on architectural rules as defined in the TEAMMATES project, see https://github.com/TEAMMATES/teammates
+- two rules are defined
+- a very simple source code is provided
+- two java classes; PersonLogic and PersonDB; each representing an implementation of an architecture concept; PersonLogic is a Logic Type; PersonDB is a DBType
+- the source code violates the two rules
+- PersonLogic does not use any DBType; PersonDB uses PersonLogic
+- specify path to architecture document
+- specify path to source code
+- specify the database in which the results should be stored
+- if database does not exist yet, a new one is created
+- context: defines the named graph where the results are stored in the Stardog knowledge base
