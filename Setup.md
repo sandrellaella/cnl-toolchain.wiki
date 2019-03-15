@@ -8,6 +8,7 @@ https://www.stardog.com/
 - CNL toolchain project contains one class with a main method
 - main method can be started from an IDE
 - or the compiled class can be invoked from the command line interface
+- in the future it is planned to provide support for continous validation, e.g., by integrating the approach into the build process (e.g. maven) or into a continuous integration server (e.g. Jenkins)
 - example project is based on architectural rules as defined in the TEAMMATES project, see https://github.com/TEAMMATES/teammates
 - two rules are defined
 - a very simple source code is provided
